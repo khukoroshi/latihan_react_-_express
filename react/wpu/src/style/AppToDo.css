@@ -1,0 +1,49 @@
+.to-do {
+  margin: 0 auto;
+  min-height: 90dvh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.to-do h1 {
+  background-color: #999;
+}
+.add-form {
+  background-color: blue;
+}
+.list-todo {
+  flex: 1;
+  display: block;
+  /* background-color: red; */
+}
+
+.list-todo button {
+  height: 20px;
+  width: 20px;
+  color: #fff;
+  border: 1px solid black;
+  text-align: center;
+  background-color: red;
+  border-radius: 50%;
+  padding: 0;
+  line-height: 0;
+}
+.list-todo span {
+  padding: 0 10px;
+}
+.list-todo input[type="checkbox"]:checked ~ span {
+  text-decoration: line-through;
+}
+.view-todo {
+  background-color: green;
+}
+.notiv {
+  background-color: #888;
+}
+.add-form,
+.list-todo,
+.notiv,
+.view-todo {
+  padding: 10px;
+  text-align: center;
+}

@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;400;600;700&display=swap");
+
+:root {
+  --color-primary: #0f4c75;
+  --color-primary-light: #3282b8;
+  --color-text: #dee2e6;
+  --color-text-dark: #333538;
+  --color-background-100: #2d3c44;
+  --color-background-500: #32383f;
+  --color-background-900: #1b262c;
+  --color-red: #fa9884;
+  --color-red-dark: #e74646;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary-light);
+  border-radius: 20px;
+  border: transparent;
+}
+
+::-webkit-scrollbar-corner {
+  background-color: transparent;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-background-900);
+  padding: 2.4rem;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+}
+
+main {
+  position: relative;
+  anchor-name: main-container;
+  margin-top: 70px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

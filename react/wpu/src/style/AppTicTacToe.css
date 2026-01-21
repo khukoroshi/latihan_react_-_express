@@ -1,0 +1,31 @@
+.game {
+  /* background-color: red; */
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.game-board {
+  /* background-color: blue; */
+}
+
+.board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 123px;
+  /* border: 1px solid black; */
+}
+.square {
+  border-radius: 0;
+  height: 40px;
+  width: 40px;
+  background-color: #fff;
+  border: 1px solid black;
+  color: black;
+  font-size: larger;
+  font-weight: 700;
+}
